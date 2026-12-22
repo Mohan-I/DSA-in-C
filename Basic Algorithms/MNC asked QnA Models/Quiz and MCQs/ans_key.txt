@@ -1,0 +1,10 @@
+1. D) Undefined behavior — Modifying a variable (x++ and ++x) more than once between two sequence points (function arguments do not have a guaranteed evaluation order in C) results in undefined behavior.
+2. B) * — The asterisk (*) is the dereference operator. & is the address-of operator.
+3. B) 6 5 — sizeof(str) counts the 5 characters plus the null terminator (\0), totaling 6 bytes. strlen(str) counts only the characters before \0.
+4. C) calloc() — calloc() allocates memory for an array of elements and initializes all bits to zero, whereas malloc() leaves memory uninitialized (garbage values).
+5. B) Prints False — a = 0 is an assignment, not a comparison (==). The expression evaluates to 0 (false), triggering the else block.
+6. C) 8 bytes — All pointer types on a 64-bit architecture require 8 bytes (64 bits) to store a memory address, regardless of the type they point to.
+7. C) 3 — Notice the semicolon ; right after the for loop header. The loop runs with an empty body until i becomes 3, and then printf executes once.
+8. D) static — A static local variable retains its value between function calls and exists for the entire runtime of the program.
+9. B) ptr is a pointer to an array of 10 integers. — Parentheses give *ptr higher precedence than []. Without parentheses (int *ptr[10]), it would be an array of 10 pointers.
+10. B) 6 — ^ is the bitwise XOR operator. In binary: 5 is 0101 and 3 is 0011. 0101 ^ 0011 = 0110, which is 6.
